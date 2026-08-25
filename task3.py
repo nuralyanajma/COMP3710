@@ -1,7 +1,7 @@
 import torch
 import matplotlib.pyplot as plt
 
-def generate_barnsley_fern_torch(n_points=200_000, device=None):
+def generate_barnsley_fern_torch(n_points=200, device=None):
     if device is None:
         if torch.cuda.is_available():
             device = torch.device("cuda")

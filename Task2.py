@@ -9,7 +9,7 @@ device = torch.device ( 'cuda' if torch.cuda.is_available () else 'cpu')
 # x_center, y_center = -0.743643887037158704752191506114774, 0.131825904205311970493132056385139
 # width = 0.005
 
-Y , X = np.mgrid [ -1.3:1.3:0.005 , -2:1:0.005]
+# Y , X = np.mgrid [ -1.3:1.3:0.005 , -2:1:0.005]
 
 # step = width / 1000.0 
 
@@ -19,19 +19,19 @@ Y , X = np.mgrid [ -1.3:1.3:0.005 , -2:1:0.005]
 # ]
 
 #julia
-# Y, X = np.mgrid[-1.5:1.5:0.005, -1.5:1.5:0.005]
+Y, X = np.mgrid[-1.5:1.5:0.005, -1.5:1.5:0.005]
 x = torch.Tensor ( X )
 y = torch.Tensor ( Y )
 z = torch.complex (x , y ) # important !
-zs=z.clone()
+# zs=z.clone()
 
 #julia
-# zs = torch.complex(x, y)
+zs = torch.complex(x, y)
 
-ns = torch.zeros_like ( z )
+# ns = torch.zeros_like ( z )
 
 #julia
-# ns = torch.zeros_like(zs)
+ns = torch.zeros_like(zs)
 z = z.to (device)
 
 c = torch.complex(torch.tensor(-0.7), torch.tensor(0.27015))
@@ -42,9 +42,9 @@ ns = ns.to(device)
 #iteration can be change to 500
 for i in range (500) :
 # Compute the new values of z : z ^2 + x
-    zs_ = zs * zs + z
+    # zs_ = zs * zs + z
     #julia
-    # zs_ = zs * zs + c
+    zs_ = zs * zs + c
     # Have we diverged with this new value ?
     not_diverged = torch.abs ( zs_ ) < 4.0
     # Update variables to compute
