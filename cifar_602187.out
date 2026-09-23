@@ -1,0 +1,24 @@
+Device: cuda
+AMP enabled: True
+epoch=1 train_loss=1.8980 test_acc=42.30% train_s=20.8 eval_s=2.2 epoch_s=23.1
+epoch=2 train_loss=1.3348 test_acc=56.93% train_s=17.1 eval_s=2.2 epoch_s=19.3
+epoch=3 train_loss=1.0313 test_acc=62.98% train_s=17.0 eval_s=2.2 epoch_s=19.2
+epoch=4 train_loss=0.8351 test_acc=71.56% train_s=17.1 eval_s=2.2 epoch_s=19.3
+epoch=5 train_loss=0.6956 test_acc=74.18% train_s=17.0 eval_s=2.2 epoch_s=19.2
+epoch=6 train_loss=0.5976 test_acc=78.46% train_s=17.3 eval_s=2.2 epoch_s=19.5
+epoch=7 train_loss=0.5290 test_acc=77.43% train_s=17.1 eval_s=2.2 epoch_s=19.4
+epoch=8 train_loss=0.4734 test_acc=78.73% train_s=17.3 eval_s=2.2 epoch_s=19.5
+epoch=9 train_loss=0.4213 test_acc=82.82% train_s=17.4 eval_s=2.2 epoch_s=19.6
+epoch=10 train_loss=0.3769 test_acc=81.42% train_s=17.3 eval_s=2.2 epoch_s=19.5
+epoch=11 train_loss=0.3315 test_acc=85.20% train_s=17.1 eval_s=2.2 epoch_s=19.3
+epoch=12 train_loss=0.2984 test_acc=85.50% train_s=17.1 eval_s=2.2 epoch_s=19.3
+epoch=13 train_loss=0.2602 test_acc=86.69% train_s=17.1 eval_s=2.2 epoch_s=19.3
+epoch=14 train_loss=0.2229 test_acc=85.36% train_s=17.1 eval_s=2.2 epoch_s=19.2
+epoch=15 train_loss=0.1907 test_acc=88.87% train_s=17.1 eval_s=2.2 epoch_s=19.3
+epoch=16 train_loss=0.1536 test_acc=89.87% train_s=17.2 eval_s=2.2 epoch_s=19.4
+epoch=17 train_loss=0.1280 test_acc=90.33% train_s=17.4 eval_s=2.2 epoch_s=19.6
+epoch=18 train_loss=0.1081 test_acc=91.02% train_s=17.0 eval_s=2.2 epoch_s=19.2
+epoch=19 train_loss=0.0942 test_acc=91.10% train_s=17.2 eval_s=2.2 epoch_s=19.4
+epoch=20 train_loss=0.0858 test_acc=91.19% train_s=17.3 eval_s=2.2 epoch_s=19.5
+Training complete.
+Saved model: cifar_resnet18.pt
