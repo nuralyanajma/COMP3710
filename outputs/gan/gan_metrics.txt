@@ -1,0 +1,5 @@
+epochs: 100
+final_d_loss: 0.4453
+final_g_loss: 3.9869
+final_diversity: 14.2604
+initial_diversity: 6.6176
